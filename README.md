@@ -1,4 +1,4 @@
-# Quick Switch
+# macOS Quick Switch
 
 在 macOS 的打开、保存文件对话框里，按快捷键跳到 Finder 窗口所在的目录，或者搜索目录后直接跳过去。功能类似 Listary 的 Quick Switch，由 Karabiner-Elements 触发。
 
@@ -21,8 +21,8 @@
 1. 下载并编译：
 
    ```bash
-   git clone https://github.com/iwaller/quick-switch.git
-   cd quick-switch
+   git clone https://github.com/iwaller/macos-quick-switch.git
+   cd macos-quick-switch
    make install
    ```
 
